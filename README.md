@@ -1,86 +1,26 @@
-<div align="center">
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/name-dark.svg"><img src="art/name-light.svg" width="415" alt="Akshat Agarwal"></picture>
+</p>
 
-# Akshat Agarwal
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/ship-dark.svg"><img src="art/ship-light.svg" width="415" alt="sudo ship --feature: initializing blind optimism, deploying questionable decisions, patching production, pretending this was the plan. Build completed with 17 warnings."></picture>
 
-```bash
-> building scalable systems and AI workflows
-> touching grass ocassionally
-```
+### ~/work
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=3000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;Backend+Systems;AI+Workflow+Engineering;RAG+%2B+LLM+Applications" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/work1-dark.svg"><img src="art/work1-light.svg" width="415" alt="Sstudize Labs: Dev lead. I guard main, mostly from myself. Samsung PRISM: Browser agents that survive a redesign."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/work2-dark.svg"><img src="art/work2-light.svg" width="415" alt="DigiTruce: Automation platform, solo. Bugs included. Metis: Taught a pipeline what each payment was for."></picture>
 
-</div>
+### ~/built
 
----
+<a href="https://github.com/imakshat27/campus-helpdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="art/helpdesk-dark.svg"><img src="art/helpdesk-light.svg" width="415" alt="Campus Helpdesk: Answers campus questions, cites sources."></picture></a>
+<a href="https://github.com/imakshat27/klynt-trading"><picture><source media="(prefers-color-scheme: dark)" srcset="art/klynt-dark.svg"><img src="art/klynt-light.svg" width="415" alt="Klynt: Self-hosted trading. Practice money only."></picture></a>
+<a href="https://github.com/imakshat27/CN-Sim"><picture><source media="(prefers-color-scheme: dark)" srcset="art/packetsim-dark.svg"><img src="art/packetsim-light.svg" width="415" alt="PacketSim: Cut a cable, packets find another way."></picture></a>
+<a href="https://droppp.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="art/drop-dark.svg"><img src="art/drop-light.svg" width="415" alt="Drop: A weekly show for student projects."></picture></a>
 
-```bash
-$ sudo ship --feature
+### ~/stack
 
-> initializing blind optimism...
-> deploying questionable decisions...
-> patching production...
-> pretending this was the intended architecture
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/stack1-dark.svg"><img src="art/stack1-light.svg" width="415" alt="TypeScript, Python, Node.js, React"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/stack2-dark.svg"><img src="art/stack2-light.svg" width="415" alt="Next.js, Postgres, Redis, Docker"></picture>
 
-build completed with 17 warnings
-```
+<br>
 
----
-
-## ~/stack
-
-`ts` `js` `py` `java` `sql`
-
-`react` `next` `tailwind`
-
-`node` `express` `rest`
-
-`postgres` `mongodb` `redis` `supabase`
-
-`rag` `ollama` `streamlit` `pandas`
-
----
-
-## ~/currently
-
-- building GenAI workflows
-- engineering transaction intelligence systems
-- making local LLMs read bank statements
-- optimizing APIs before necessary
-- debugging things that should not be breaking
-
----
-
-## ~/activity
-
-<img src="https://raw.githubusercontent.com/imakshat27/imakshat27/activity-assets/activity-90d.svg" width="100%" alt="GitHub Activity Graph" />
-
-
----
-
-## ~/philosophy
-
-```bash
-99 little bugs in the code
-99 little bugs
-
-take one down
-patch it around
-
-127 little bugs in the code
-```
-
----
-
-## ~/contact
-
-```yaml
-email:     agarwalakshat2710@gmail.com
-x:         x.com/imakshat_27
-linkedin:  linkedin.com/in/imakshat27
-portfolio: imakshat.com
-location:  Ahmedabad, IN
-```
-
-
-> there is nothing more permanent than a temporary fix
-
+[Résumé](https://imakshat.com/resume.pdf) if you're hiring, [email](mailto:agarwalakshat2710@gmail.com) if something's on fire.
